@@ -1,0 +1,331 @@
+{
+  "bootstrap_95_ci": {
+    "n_samples": 150,
+    "n_bootstrap": 1000,
+    "baseline_rej_ci": {
+      "mean_pct": 45.33,
+      "ci_low_pct": 36.67,
+      "ci_high_pct": 52.67
+    },
+    "baseline_err_ci": {
+      "mean_pct": 54.67,
+      "ci_low_pct": 47.33,
+      "ci_high_pct": 63.33
+    },
+    "m1_rej_ci": {
+      "mean_pct": 100.0,
+      "ci_low_pct": 100.0,
+      "ci_high_pct": 100.0
+    },
+    "m1_err_ci": {
+      "mean_pct": 0.0,
+      "ci_low_pct": 0.0,
+      "ci_high_pct": 0.0
+    }
+  },
+  "ablation_top_k": {
+    "k=1": {
+      "abstain_rate_pct": 100.0
+    },
+    "k=3": {
+      "abstain_rate_pct": 100.0
+    },
+    "k=5": {
+      "abstain_rate_pct": 100.0
+    }
+  },
+  "ablation_chunk_size": {
+    "chunk_100": {
+      "abstain_rate_pct": 100.0
+    },
+    "chunk_200": {
+      "abstain_rate_pct": 100.0
+    },
+    "chunk_400": {
+      "abstain_rate_pct": 100.0
+    }
+  },
+  "error_analysis_count": 35,
+  "error_analysis_samples": [
+    {
+      "sample_id": 0,
+      "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.1087,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 1,
+      "query": "The genre of the drama \"Good Sam\" is what?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0244,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 2,
+      "query": "Who won the 2022 Citrus Bowl?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0207,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 4,
+      "query": "How many vehicles did Tesla deliver in 2021?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.1724,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 5,
+      "query": "Which company acquired ShowBiz Cinemas?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0155,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 6,
+      "query": "Where is the Super Bowl held in 2022?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0496,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 9,
+      "query": "How much are GA Tech softball 2022 season tickets?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0323,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 10,
+      "query": "When does the 2022 Olympic Winter Games end?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.032,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 11,
+      "query": "Who won the Spanish Super Cup 2022?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.1724,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 12,
+      "query": "How much is Microsoft acquiring Activision Blizzard for?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0286,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 13,
+      "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.1029,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 14,
+      "query": "When is the Sports Star of the Year Awards Show 2022?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.1296,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 15,
+      "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.1154,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 17,
+      "query": "What is the name of Meta's AI supercomputer?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0355,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 19,
+      "query": "When do the Paralympic Winter Games 2022 start?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.1481,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 23,
+      "query": "Who won women's 500m speed skating at the 2022 Winter Olympics?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0619,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 24,
+      "query": "When was Lost Ark game release on Steam?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0678,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 26,
+      "query": "What is the genre of The Endgame (TV show)?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0311,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 28,
+      "query": "When was Elden Ring being released?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0171,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 30,
+      "query": "Which country won the most medals at the 2022 Winter Olympics?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0882,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 31,
+      "query": "Who won the Male Vocalist of the Year at the 2022 CMA ?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.1765,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 35,
+      "query": "who will direct Irredeemable film?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0115,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 37,
+      "query": "Who is being honored with the 2022 Warrior Award?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.1333,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 39,
+      "query": "Who stars in The Lost City?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0462,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 42,
+      "query": "What film won the 2022 Academy Award for Best Picture?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0357,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 45,
+      "query": "Which alnum won the Album of the Year GRAMMYs 2022",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0455,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 50,
+      "query": "Who won the 2022 Masters Tournament?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.12,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 51,
+      "query": "Who won the women's singles Australian Open 2022?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0476,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 52,
+      "query": "Who won the women's singles Australian Open 2023?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0323,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 54,
+      "query": "Who won the men's singles Australian Open 2023?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0714,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 55,
+      "query": "Who won the women's singles French Open 2022?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0968,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 58,
+      "query": "Who won the men's singles French Open 2022?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.061,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 60,
+      "query": "who the women's singles wimbledon 2022?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.0508,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 62,
+      "query": "Who won the men's singles wimbledon 2022?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.05,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    },
+    {
+      "sample_id": 63,
+      "query": "Who won the men's singles wimbledon 2023?",
+      "baseline_hallucinated": true,
+      "m1_max_sim": 0.1333,
+      "m1_abstained": true,
+      "error_category": "Baseline_Hallucination_Fixed_By_M1"
+    }
+  ]
+}

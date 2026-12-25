@@ -1,0 +1,47 @@
+[
+  {
+    "point": "1. Thận trọng (Conservative)",
+    "tau_1": 0.55,
+    "tau_2": 0.60,
+    "desc": "Ưu tiên triệt tiêu tối đa ảo giác (Risk = 0%)",
+    "metrics": {
+      "rejection_rate": 100.0,
+      "error_rate": 0.0,
+      "baseline_rejection": 47.0,
+      "baseline_error": 53.0,
+      "m1_early": 1,
+      "m2_rescued": 99,
+      "reduction": 100.0
+    }
+  },
+  {
+    "point": "2. Cân bằng (Balanced)",
+    "tau_1": 0.45,
+    "tau_2": 0.50,
+    "desc": "Cân bằng tối ưu giữa rủi ro ảo giác và tỷ lệ trả lời",
+    "metrics": {
+      "rejection_rate": 96.0,
+      "error_rate": 4.0,
+      "baseline_rejection": 47.0,
+      "baseline_error": 53.0,
+      "m1_early": 1,
+      "m2_rescued": 95,
+      "reduction": 92.45
+    }
+  },
+  {
+    "point": "3. Bao phủ cao (High Coverage)",
+    "tau_1": 0.35,
+    "tau_2": 0.40,
+    "desc": "Chấp nhận rủi ro thấp (9%) để đạt tỷ lệ bao phủ trả lời cao nhất",
+    "metrics": {
+      "rejection_rate": 91.0,
+      "error_rate": 9.0,
+      "baseline_rejection": 47.0,
+      "baseline_error": 53.0,
+      "m1_early": 0,
+      "m2_rescued": 91,
+      "reduction": 83.02
+    }
+  }
+]

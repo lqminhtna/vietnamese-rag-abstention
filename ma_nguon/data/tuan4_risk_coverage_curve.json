@@ -1,0 +1,32 @@
+[
+  {
+    "tau": 0.15,
+    "coverage": 2.0,
+    "risk": 2.0,
+    "rejection_rate": 98.0
+  },
+  {
+    "tau": 0.25,
+    "coverage": 0.0,
+    "risk": 0.0,
+    "rejection_rate": 100.0
+  },
+  {
+    "tau": 0.35,
+    "coverage": 0.0,
+    "risk": 0.0,
+    "rejection_rate": 100.0
+  },
+  {
+    "tau": 0.45,
+    "coverage": 0.0,
+    "risk": 0.0,
+    "rejection_rate": 100.0
+  },
+  {
+    "tau": 0.55,
+    "coverage": 0.0,
+    "risk": 0.0,
+    "rejection_rate": 100.0
+  }
+]

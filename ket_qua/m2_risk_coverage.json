@@ -1,0 +1,7 @@
+[
+  { "tau_2": 0.3, "coverage": 19.0, "risk": 19.0, "rejection_rate": 81.0 },
+  { "tau_2": 0.4, "coverage": 13.0, "risk": 13.0, "rejection_rate": 87.0 },
+  { "tau_2": 0.5, "coverage": 5.0,  "risk": 5.0,  "rejection_rate": 95.0 },
+  { "tau_2": 0.6, "coverage": 2.0,  "risk": 2.0,  "rejection_rate": 98.0 },
+  { "tau_2": 0.7, "coverage": 0.0,  "risk": 0.0,  "rejection_rate": 100.0 }
+]
