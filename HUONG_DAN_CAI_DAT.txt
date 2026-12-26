@@ -1,0 +1,35 @@
+====================================================================
+HƯỚNG DẪN MÔI TRƯỜNG & CÀI ĐẶT HỆ THỐNG (ĐỒ ÁN CHUYÊN NGÀNH)
+Sinh viên: Lê Quang Minh (MSSV: 2380601342)
+GVHD: ThS. Nguyễn Hữu Trung
+Đề tài: Nghiên cứu Cơ chế Từ chối Trả lời cho Hệ thống RAG khi Không đủ Bằng chứng
+====================================================================
+
+1. YÊU CẦU MÔI TRƯỜNG:
+   - Hệ điều hành: Windows 10 / 11
+   - Python: >= 3.10 (đã kiểm thử trên Python 3.12)
+   - Trình duyệt web: Chrome / Edge / Firefox
+   - Cơ sở dữ liệu (SQL): Không sử dụng SQL. Hệ thống sử dụng kho ngữ cảnh
+     dạng JSON/JS (demo/rgb_corpus.js và ket_qua/*.json).
+
+2. CÁCH 1 — CHẠY NHANH GIAO DIỆN DEMO (KHÔNG CẦN CÀI ĐẶT):
+   - Mở trực tiếp tệp: demo/index.html bằng trình duyệt bất kỳ.
+
+3. CÁCH 2 — CHẠY FULL BACKEND FASTAPI + DEMO WEB:
+   Bước 1: Mở CMD / PowerShell tại thư mục gốc của project (chứa thư mục ma_nguon, demo).
+   Bước 2: Cài đặt thư viện cần thiết:
+           pip install fastapi uvicorn
+   Bước 3: Khởi động Backend server:
+           uvicorn ma_nguon.server:app --host 127.0.0.1 --port 8000
+   Bước 4: Mở trình duyệt truy cập:
+           http://127.0.0.1:8000
+           (Hoặc xem tài liệu API Swagger tại: http://127.0.0.1:8000/docs)
+
+4. CÁCH 3 — CHẠY THỰC NGHIỆM PYTHON (TÁI LẬP SỐ LIỆU NCKH):
+   - Cài đặt thư viện:
+     pip install sentence-transformers openai requests tqdm
+   - Chạy lần lượt:
+     python ma_nguon/retrieval_gate_m1.py
+     python ma_nguon/evidence_verifier_m2.py --variant M2-B --tau_2 0.50
+     python ma_nguon/combined_pipeline_m3.py --points
+====================================================================
